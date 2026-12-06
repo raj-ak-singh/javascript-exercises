@@ -9,7 +9,18 @@
 
 // Add your code right below, good luck!
 
+// step 2
+let firstName = "Carlos";
+let lastName = "Stevenson";
+let thisYear = 1965;
+let birthYear =1947;
+let greeting = `Hello! My name is ${firstName} ${lastName} and I am ${thisYear - birthYear} years old.`;
 
+
+// step 3
+let fullName = firstName +" "+ lastName;
+let age = thisYear - birthYear;
+greeting = `Hello! My name is ${fullName} and I am ${age} years old.`
 
 
 
